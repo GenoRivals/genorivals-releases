@@ -1,3 +1,3 @@
-# mimmorivals-releases
+# genorivals-releases
 
-Installer and client release artifacts for Mimmorivals. See the Releases page for downloads.
+Installer and client release artifacts for GenoRivals. See the Releases page for downloads.
